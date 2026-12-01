@@ -1,2 +1,2 @@
 # ilyaskeskin.github.io
-app-ads.txt for Usta Shop
+Mist & Pine Game Studio web sitesi (index.html, TR/EN) ve Usta Shop için app-ads.txt.

@@ -35,6 +35,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:22p
 section{padding:24px 0 72px}
 h2{font:800 14px Montserrat;letter-spacing:.24em;color:var(--teal);text-transform:uppercase;margin-bottom:20px}
 .game{display:grid;grid-template-columns:132px 1fr;gap:28px;align-items:center;background:var(--card);border-radius:24px;padding:28px;box-shadow:0 1px 0 rgba(11,41,27,.06),0 18px 40px -28px rgba(11,41,27,.4)}
+.game+.game{margin-top:28px}
 .game img{width:132px;height:132px;border-radius:28px}
 .game h3{font:800 26px Montserrat;color:var(--pine)}
 .game .genre{font:600 13px Inter;color:var(--sage);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 10px}
@@ -93,6 +94,24 @@ html[lang=en] [data-l=tr],html[lang=tr] [data-l=en]{display:none!important}
 
 <section id="games">
  <h2><span data-l="en">Our games</span><span data-l="tr">Oyunlarımız</span></h2>
+ <article class="game">
+  <img src="img/divoid.png" alt="Divoid: Cut &amp; Trap">
+  <div>
+   <h3><span data-l="en">Divoid: Cut &amp; Trap</span><span data-l="tr">Divoid: Kes ve Hapset</span></h3>
+   <div class="genre"><span data-l="en">Arcade · Area Capture</span><span data-l="tr">Arcade · Alan Kapatma</span></div>
+   <p><span data-l="en">Cut the field, trap the boss! A 16-bit arcade area-capture game with 20 lost worlds hidden under the fog and 20 unique bosses.</span><span data-l="tr">Alanı kes, boss'u hapset! Sisin altında saklı 20 kayıp dünya ve 20 özgün boss ile 16-bit arcade alan kapatma oyunu.</span></p>
+   <div class="links">
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.divoid.game" rel="noopener">Google Play</a>
+    <a class="btn ghost" data-l="en" href="https://ilyaskeskin.github.io/divoid-site/privacy.html">Privacy policy</a>
+    <a class="btn ghost" data-l="tr" href="https://ilyaskeskin.github.io/divoid-site/privacy.html">Gizlilik politikası</a>
+   </div>
+  </div>
+  <div class="trailer">
+   <div class="trailer-label"><span data-l="en">Watch the trailer</span><span data-l="tr">Tanıtım videosunu izle</span></div>
+   <div class="video" data-l="en"><iframe src="https://www.youtube-nocookie.com/embed/rsTjVdW2Yq4?rel=0" title="Divoid: Cut &amp; Trap – Game Trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+   <div class="video" data-l="tr"><iframe src="https://www.youtube-nocookie.com/embed/M4wqvL4cd8o?rel=0" title="Divoid: Kes ve Hapset – Oyun Tanıtımı" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+ </article>
  <article class="game">
   <img src="img/usta-shop.png" alt="Usta Shop: Garage Sort">
   <div>

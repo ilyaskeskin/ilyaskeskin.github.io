@@ -48,6 +48,7 @@ h2{font:800 14px Montserrat;letter-spacing:.24em;color:var(--teal);text-transfor
 .shots a{display:block;border-radius:12px;overflow:hidden}
 .shots a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .game .shots img{display:block;width:100%;height:auto;border-radius:0}
+.shots.phone{grid-template-columns:repeat(4,1fr)}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;font:600 15px Inter;text-decoration:none}
 .btn.primary{background:var(--pine);color:#fff}
@@ -68,6 +69,7 @@ footer{border-top:1px solid #D3DDD7;padding:28px 0 40px;color:var(--muted);font-
 footer a{color:var(--teal)}
 html[lang=en] [data-l=tr],html[lang=tr] [data-l=en]{display:none!important}
 @media (max-width:720px){
+ .shots.phone{grid-template-columns:repeat(2,1fr)}
  .game{grid-template-columns:1fr;text-align:center;justify-items:center}
  .links{justify-content:center}
  .values{grid-template-columns:1fr}
@@ -132,8 +134,8 @@ html[lang=en] [data-l=tr],html[lang=tr] [data-l=en]{display:none!important}
   <img src="img/usta-shop.png" alt="Usta Shop: Garage Sort">
   <div>
    <h3>Usta Shop: Garage Sort</h3>
-   <div class="genre"><span data-l="en">Puzzle · Sorting</span><span data-l="tr">Bulmaca · Sıralama</span></div>
-   <p><span data-l="en">Run a busy garage: sort car parts on the shelves, match three of a kind and get every job done before the timer runs out.</span><span data-l="tr">Hareketli bir dükkânı yönet: oto parçalarını raflara diz, üçlüleri eşleştir ve her işi süre bitmeden tamamla.</span></p>
+   <div class="genre"><span data-l="en">Puzzle · Sorting · City building</span><span data-l="tr">Bulmaca · Sıralama · Şehir kurma</span></div>
+   <p><span data-l="en">Leo and Mia run the busiest garage in town. Sort 3D car parts on the shelves, match three of a kind and finish every job before the timer runs out. Then grow your 3D industrial cities building by building, dress up your master and climb the Master League.</span><span data-l="tr">Leo ve Mia sanayinin en hareketli dükkânını işletiyor. 3B oto parçalarını raflara diz, üçlüleri eşleştir ve her işi süre bitmeden tamamla. Sonra 3B sanayi şehirlerini bina bina büyüt, ustanı giydir ve Usta Ligi'nde yüksel.</span></p>
    <div class="links">
     <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.ustadukkani.sort" rel="noopener">Google Play</a>
     <a class="btn ghost" data-l="en" href="https://ilyaskeskin.github.io/usta-shop/privacy.html">Privacy policy</a>
@@ -144,6 +146,18 @@ html[lang=en] [data-l=tr],html[lang=tr] [data-l=en]{display:none!important}
    <div class="trailer-label"><span data-l="en">Watch the trailer</span><span data-l="tr">Tanıtım videosunu izle</span></div>
    <div class="video" data-l="en"><iframe src="https://www.youtube-nocookie.com/embed/bHPRcowaPwM?rel=0" title="Usta Shop: Garage Sort – Game Trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
    <div class="video" data-l="tr"><iframe src="https://www.youtube-nocookie.com/embed/7yME0KBa1pQ?rel=0" title="Usta Shop: Garage Sort – Oyun Tanıtımı" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+  <div class="shots phone" data-l="en">
+   <a href="img/usta/en-sehir.webp"><img src="img/usta/en-sehir.webp" width="590" height="1279" loading="lazy" alt="Auto Repair Street: the first 3D city with repair shops and a pickup truck"></a>
+   <a href="img/usta/en-raf.webp"><img src="img/usta/en-raf.webp" width="590" height="1279" loading="lazy" alt="A level: car parts on wooden shelves with four boosters"></a>
+   <a href="img/usta/en-liman.webp"><img src="img/usta/en-liman.webp" width="590" height="1279" loading="lazy" alt="Harbor Works: a 3D port city with a crane, containers and a tugboat"></a>
+   <a href="img/usta/en-usta.webp"><img src="img/usta/en-usta.webp" width="590" height="1279" loading="lazy" alt="Mia in the wardrobe with outfits to choose from"></a>
+  </div>
+  <div class="shots phone" data-l="tr">
+   <a href="img/usta/tr-sehir.webp"><img src="img/usta/tr-sehir.webp" width="590" height="1279" loading="lazy" alt="Oto Tamir Sokağı: tamirhaneleri ve kamyonetiyle ilk 3B şehir"></a>
+   <a href="img/usta/tr-raf.webp"><img src="img/usta/tr-raf.webp" width="590" height="1279" loading="lazy" alt="Bölüm: ahşap raflarda oto parçaları ve dört güçlendirici"></a>
+   <a href="img/usta/tr-liman.webp"><img src="img/usta/tr-liman.webp" width="590" height="1279" loading="lazy" alt="Liman Sanayisi: vinci, konteynerleri ve römorkörüyle 3B liman şehri"></a>
+   <a href="img/usta/tr-lig.webp"><img src="img/usta/tr-lig.webp" width="590" height="1279" loading="lazy" alt="Usta Ligi haftalık sıralaması"></a>
   </div>
  </article>
 </section>
